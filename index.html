@@ -4,209 +4,512 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sofia Vallejo | Marketing & Strategy</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+<title>Sofía Vallejo | Business, Marketing & Strategy</title>
+<meta name="description" content="Sofía Vallejo — connecting business, people and ideas through marketing, strategy and creativity.">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
 :root {
-  --blue: #183b63;
-  --light-blue: #dceafa;
-  --cream: #f8f7f2;
-  --orange: #f18b61;
-  --ink: #202d3b;
+  --navy: #102c50;
+  --blue: #244f7c;
+  --mid-blue: #6d91b5;
+  --soft-blue: #dce8f2;
+  --ice: #f3f7fb;
+  --white: #ffffff;
+  --text: #24364a;
+  --muted: #65778a;
+  --line: #d9e3ed;
+  --heading: "Century Gothic", "Manrope", sans-serif;
+  --body: "Manrope", "Century Gothic", sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
 html { scroll-behavior: smooth; }
+
 body {
-  background: var(--cream);
-  color: var(--ink);
-  font-family: 'DM Sans', sans-serif;
-  line-height: 1.6;
+  font-family: var(--body);
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
 }
+
 a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1160px, 88%);
+  margin: 0 auto;
+}
 
 nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 24px 8%;
-  border-bottom: 1px solid #dddcd5;
+  padding: 24px 6%;
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
-.logo { font-weight: 700; font-size: 20px; color: var(--blue); }
-.nav-links { display: flex; gap: 26px; font-size: 13px; }
-.nav-links a:hover { color: var(--orange); }
+
+.logo {
+  font-family: var(--heading);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--navy);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.nav-links a:hover { color: var(--mid-blue); }
 
 .hero {
-  background: var(--blue);
-  color: white;
-  padding: 110px 10% 100px;
-  position: relative;
+  background: var(--ice);
+  padding: 76px 0 84px;
   overflow: hidden;
 }
-.hero:after {
-  content: "S";
-  position: absolute;
-  right: 5%;
-  bottom: -150px;
-  font-family: 'Playfair Display', serif;
-  font-size: 500px;
-  color: rgba(255,255,255,.045);
-}
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 11px;
-  color: #b9d6f3;
-  margin-bottom: 24px;
-}
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 7vw, 88px);
-  line-height: 1.08;
-  max-width: 850px;
-  margin-bottom: 25px;
-}
-.hero h1 em { color: #f4a27e; }
-.hero p {
-  max-width: 560px;
-  font-size: 17px;
-  color: #e0eaf5;
-  margin-bottom: 35px;
-}
-.button {
-  display: inline-block;
-  background: var(--orange);
-  color: #172b40;
-  padding: 13px 23px;
-  border-radius: 3px;
-  font-size: 13px;
-  font-weight: 700;
-}
-.button:hover { background: white; }
 
-section { padding: 90px 10%; }
-.section-label {
-  color: #d47750;
-  text-transform: uppercase;
-  font-size: 11px;
-  letter-spacing: 3px;
-  margin-bottom: 15px;
-}
-h2 {
-  font-family: 'Playfair Display', serif;
-  color: var(--blue);
-  font-size: clamp(34px, 4vw, 50px);
-  line-height: 1.2;
-  margin-bottom: 25px;
-}
-.about-grid {
+.hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 70px;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 65px;
   align-items: center;
 }
-.about-text { font-size: 16px; color: #56616c; }
-.about-text p { margin-bottom: 18px; }
-.quote {
-  background: var(--light-blue);
-  padding: 38px;
-  border-left: 4px solid var(--orange);
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  color: var(--blue);
-  font-style: italic;
-}
-.experience { background: #edf2f6; }
-.experience-item {
-  display: flex;
-  justify-content: space-between;
-  gap: 25px;
-  padding: 24px 0;
-  border-bottom: 1px solid #d1dbe3;
-}
-.experience-item h3 { color: var(--blue); font-size: 18px; }
-.experience-item p { color: #65717d; font-size: 14px; }
-.experience-item span { color: #d47750; font-size: 12px; white-space: nowrap; }
 
-.projects-grid {
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--mid-blue);
+  margin-bottom: 22px;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading);
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.hero-tagline {
+  font-family: var(--heading);
+  font-size: clamp(19px, 2.4vw, 27px);
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 22px;
+}
+
+.hero-copy {
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 21px;
+  background: var(--navy);
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  border: 1px solid var(--navy);
+  transition: .2s;
+}
+
+.button:hover {
+  background: var(--blue);
+  transform: translateY(-2px);
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--navy);
+}
+
+.button-outline:hover { color: white; }
+
+.portrait-frame {
+  background: var(--soft-blue);
+  padding: 13px;
+  max-width: 410px;
+  margin-left: auto;
+  transform: rotate(1deg);
+}
+
+.portrait-frame img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.image-note {
+  font-size: 10px;
+  color: var(--muted);
+  text-align: right;
+  margin-top: 12px;
+}
+
+section { padding: 95px 0; }
+
+.section-label {
+  color: var(--mid-blue);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 10px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-size: clamp(30px, 4vw, 43px);
+  margin-bottom: 24px;
+}
+
+.section-intro {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 700px;
+  line-height: 1.9;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.about-highlight {
+  background: var(--navy);
+  color: white;
+  padding: 35px;
+}
+
+.about-highlight h3 {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.about-highlight p {
+  font-size: 13px;
+  color: #dce8f2;
+  line-height: 1.9;
+}
+
+.story-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.experience { background: var(--ice); }
+
+.timeline {
+  margin-top: 42px;
+  border-top: 1px solid var(--line);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 35px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.timeline-date {
+  color: var(--mid-blue);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.timeline-item h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.timeline-company {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 730px;
+}
+
+.work-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 22px;
+  margin-top: 42px;
+}
+
+.work-card {
+  border: 1px solid var(--line);
+  padding: 34px;
+  background: white;
+  transition: .2s;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--mid-blue);
+}
+
+.work-number {
+  color: var(--mid-blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.work-card h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.work-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.work-type {
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.work-link {
+  display: inline-block;
+  color: var(--navy);
+  font-size: 11px;
+  font-weight: 800;
+  border-bottom: 1px solid var(--mid-blue);
+  padding-bottom: 4px;
+}
+
+.molca {
+  background: var(--navy);
+  color: white;
+}
+
+.molca h2, .molca h3 { color: white; }
+
+.molca .section-label { color: #a9c5df; }
+
+.molca .section-intro { color: #d5e2ef; }
+
+.molca-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
   margin-top: 40px;
 }
-.project {
-  background: white;
-  border: 1px solid #e7e4dc;
-  transition: transform .2s;
+
+.molca-photo {
+  background: #dce8f2;
+  padding: 12px;
 }
-.project:hover { transform: translateY(-5px); }
-.project-art {
-  height: 190px;
+
+.molca-photo img {
+  display: block;
+  width: 100%;
+  height: 390px;
+  object-fit: contain;
+  background: #f4f5f3;
+}
+
+.molca-copy p {
+  color: #d5e2ef;
+  font-size: 13px;
+  line-height: 2;
+  margin: 18px 0;
+}
+
+.molca-stats {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: 'Playfair Display', serif;
-  font-size: 35px;
-  color: white;
-  padding: 20px;
-  text-align: center;
+  gap: 30px;
+  margin-top: 28px;
+  flex-wrap: wrap;
 }
-.art-one { background: #264f70; }
-.art-two { background: #d18b66; }
-.art-three { background: #8a9d83; }
-.art-four { background: #35465d; }
-.project-info { padding: 25px; }
-.project-info small {
-  color: #d47750;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+
+.molca-stats strong {
+  display: block;
+  font-family: var(--heading);
+  font-size: 25px;
+  color: white;
+}
+
+.molca-stats span {
+  display: block;
+  color: #b9cde0;
   font-size: 10px;
 }
-.project-info h3 { color: var(--blue); margin: 8px 0; font-size: 21px; }
-.project-info p { color: #68727d; font-size: 14px; }
 
-.skills { background: var(--light-blue); }
+.brands {
+  background: var(--ice);
+  text-align: center;
+}
+
+.brand-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 38px;
+}
+
+.brand-item {
+  border: 1px solid #c9d8e6;
+  background: white;
+  color: var(--navy);
+  padding: 17px 25px;
+  font-family: var(--heading);
+  font-weight: 800;
+  font-size: 15px;
+  min-width: 145px;
+}
+
+.beyond-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 35px;
+}
+
+.beyond-card {
+  border-top: 2px solid var(--mid-blue);
+  padding-top: 22px;
+}
+
+.beyond-card h3 {
+  font-size: 20px;
+  margin-bottom: 13px;
+}
+
+.beyond-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.skills {
+  background: var(--ice);
+}
+
 .skills-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
+  gap: 10px;
+  margin-top: 30px;
 }
-.skills-list span {
-  border: 1px solid #9eb8d3;
-  padding: 11px 18px;
-  border-radius: 30px;
-  font-size: 13px;
+
+.skill {
+  padding: 10px 15px;
+  border: 1px solid #c9d8e6;
   color: var(--blue);
+  background: white;
+  font-size: 11px;
+  font-weight: 700;
 }
 
 .contact {
-  background: var(--blue);
+  text-align: center;
+  background: var(--navy);
   color: white;
-  text-align: center;
-}
-.contact h2 { color: white; }
-.contact p { color: #d8e4f0; margin-bottom: 30px; }
-.contact .section-label { color: #f4a27e; }
-.contact-links { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; }
-.contact-links a { color: #f4a27e; font-weight: 600; font-size: 14px; }
-footer {
-  text-align: center;
-  padding: 22px;
-  font-size: 12px;
-  color: #77818a;
 }
 
-@media(max-width:700px) {
+.contact h2 { color: white; }
+
+.contact .section-label { color: #a9c5df; }
+
+.contact p {
+  color: #d5e2ef;
+  font-size: 14px;
+  margin: 18px auto 28px;
+  max-width: 520px;
+}
+
+.contact .button {
+  background: white;
+  color: var(--navy);
+  border-color: white;
+}
+
+footer {
+  padding: 23px 6%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 10px;
+  background: #f3f7fb;
+}
+
+footer a { color: var(--blue); font-weight: 800; }
+
+@media (max-width: 800px) {
   nav { padding: 18px 6%; }
-  .nav-links { gap: 12px; font-size: 11px; }
-  .hero { padding: 75px 7%; }
-  section { padding: 65px 7%; }
-  .about-grid, .projects-grid { grid-template-columns: 1fr; }
+  .nav-links { gap: 12px; font-size: 10px; }
+  .hero-grid, .about-grid, .molca-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  .portrait-frame { margin: 0 auto; max-width: 350px; }
   .about-grid { gap: 30px; }
-  .experience-item { flex-direction: column; gap: 5px; }
-  .project-art { height: 160px; }
+  .timeline-item { grid-template-columns: 1fr; gap: 8px; }
+  .work-grid, .beyond-grid { grid-template-columns: 1fr; }
+  section { padding: 70px 0; }
+}
+
+@media (max-width: 520px) {
+  .nav-links { display: none; }
+  .hero { padding: 55px 0; }
+  h1 { font-size: 43px; }
+  .molca-photo img { height: 280px; }
+  footer { flex-direction: column; }
 }
 </style>
 </head>
@@ -214,172 +517,395 @@ footer {
 <body>
 
 <nav>
-  <a class="logo" href="#">SV.</a>
+  <a class="logo" href="#home">SOFÍA VALLEJO</a>
   <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#work">Work</a>
-    <a href="#contact">Contact</a>
+    <a href="#about">ABOUT</a>
+    <a href="#experience">EXPERIENCE</a>
+    <a href="#work">SELECTED WORK</a>
+    <a href="#molca">MOLCA</a>
+    <a href="#contact">CONTACT</a>
   </div>
 </nav>
 
-<header class="hero">
-  <div class="eyebrow">Marketing · Strategy · Creativity</div>
-  <h1>Hi, I'm Sofia.<br>I turn <em>ideas</em> into impact.</h1>
-  <p>
-    Industrial Engineer turned marketing strategist.
-    Passionate about brands, consumer behavior, innovation
-    and creating meaningful connections.
-  </p>
-  <a class="button" href="#work">Explore my work ↓</a>
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Business · Marketing · Strategy</div>
+      <h1>Hi, I'm<br>Sofía Vallejo.</h1>
+      <div class="hero-tagline">Connecting business, people & ideas.</div>
+      <p class="hero-copy">
+        Curious by nature. Strategic by experience. Creative by choice.
+        I enjoy understanding the bigger picture, discovering what moves
+        people, and turning ideas into something meaningful.
+      </p>
+      <div class="hero-buttons">
+        <a class="button" href="#work">EXPLORE MY WORK</a>
+        <a class="button button-outline" href="#about">GET TO KNOW ME</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="portrait-frame">
+        <img src="assets/sofia.jpg" alt="Sofía Vallejo at her Northwestern graduation">
+      </div>
+      <div class="image-note">A new chapter at Northwestern University</div>
+    </div>
+  </div>
 </header>
 
 <section id="about">
-  <div class="about-grid">
-    <div>
-      <div class="section-label">01 / A little about me</div>
-      <h2>Strategy meets creativity.</h2>
-      <div class="about-text">
-        <p>
-          My journey started in Industrial Engineering, where I learned
-          to understand businesses, solve problems and think strategically.
-        </p>
-        <p>
-          Through experiences in procurement, supply chain and innovation
-          at companies like Unilever, Danone and Eastman, I discovered
-          something: I was just as interested in the people behind
-          the business as the business itself.
-        </p>
-        <p>
-          That curiosity led me to Northwestern University's Medill
-          School, where I am pursuing my Master's in Integrated
-          Marketing Communications.
-        </p>
-        <p>
-          Today, I bring together analytical thinking, consumer insights
-          and creativity to build brands and ideas that make a difference.
-        </p>
-      </div>
+  <div class="container about-grid">
+    <div class="about-highlight">
+      <div class="eyebrow">A little about me</div>
+      <h3>Different perspectives make better ideas.</h3>
+      <p>
+        I believe the most interesting opportunities often happen
+        when business, creativity, and people come together.
+      </p>
     </div>
-    <div class="quote">
-      "You always have the NO, so go for the YES."
+
+    <div class="story-copy">
+      <div class="section-label">My story</div>
+      <h2 class="section-title">A journey that keeps evolving.</h2>
+      <p>
+        I've always been curious about how things work, why people make
+        the choices they do, and what makes a business or a brand stand out.
+      </p>
+      <p>
+        My journey started in Industrial Engineering, where I learned to
+        look at the bigger picture and understand how different pieces
+        come together. That curiosity took me into the world of business
+        operations, working with companies like Unilever, Danone, and Eastman.
+      </p>
+      <p>
+        Over time, I found myself drawn to a different side of business:
+        the people, the ideas, and the stories behind the brands. I wanted
+        to understand not only how businesses work, but how they connect
+        with people.
+      </p>
+      <p>
+        That curiosity brought me to Northwestern University's Medill School,
+        where I'm building on my business background through marketing,
+        consumer insights, research, and strategy.
+      </p>
+      <p>
+        Today, I enjoy bringing different perspectives together, asking
+        questions, spotting opportunities, and turning ideas into something
+        meaningful.
+      </p>
     </div>
   </div>
 </section>
 
 <section class="experience" id="experience">
-  <div class="section-label">02 / The journey</div>
-  <h2>Where I've been.</h2>
+  <div class="container">
+    <div class="section-label">The experience behind the ideas</div>
+    <h2 class="section-title">Where I've been learning and growing.</h2>
+    <p class="section-intro">
+      My path has taken me across procurement, business operations,
+      innovation, and marketing. Each experience has added a different
+      perspective to the way I approach business challenges.
+    </p>
 
-  <div class="experience-item">
-    <div>
-      <h3>Northwestern University — Medill</h3>
-      <p>Master's in Integrated Marketing Communications</p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">JUN 2026 — AUG 2026</div>
+        <div>
+          <h3>Graduate Marketing Team Consultant</h3>
+          <div class="timeline-company">PANERA BREAD · CHICAGO, USA</div>
+          <p>
+            Worked on consumer, stakeholder, and brand research to uncover
+            growth opportunities. Helped develop go-to-market and integrated
+            marketing strategies, translating insights into priorities,
+            tactics, and execution plans.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">NOV 2023 — SEP 2025</div>
+        <div>
+          <h3>Procurement Coordinator, Foods Division</h3>
+          <div class="timeline-company">UNILEVER · MEXICO CITY, MEXICO</div>
+          <p>
+            Led cross-functional projects across regions, supporting business
+            continuity and innovation initiatives. Worked with teams and
+            suppliers to turn complex challenges into practical solutions.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">MAY 2022 — OCT 2023</div>
+        <div>
+          <h3>Direct Procurement Associate Manager</h3>
+          <div class="timeline-company">DANONE · MEXICO CITY, MEXICO</div>
+          <p>
+            Developed market-driven strategies, built strategic supplier
+            partnerships, and supported business resilience through
+            collaboration and negotiation.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">NOV 2020 — MAY 2022</div>
+        <div>
+          <h3>Direct Procurement Representative</h3>
+          <div class="timeline-company">EASTMAN CHEMICALS · MEXICO CITY, MEXICO</div>
+          <p>
+            Worked on digital transformation initiatives and built a
+            marketing supplier portfolio from the ground up, connecting
+            business needs with external partners.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">OCT 2019 — NOV 2020</div>
+        <div>
+          <h3>Marketing & Business Services Intern</h3>
+          <div class="timeline-company">UNILEVER · MEXICO CITY, MEXICO</div>
+          <p>
+            Supported marketing initiatives and led the first Digital
+            Influencer project for the marketing team, coordinating
+            suppliers across different regions.
+          </p>
+        </div>
+      </div>
     </div>
-    <span>2025 — 2026</span>
-  </div>
-  <div class="experience-item">
-    <div>
-      <h3>Unilever</h3>
-      <p>Procurement · Packaging · Supplier Management</p>
-    </div>
-    <span>Professional experience</span>
-  </div>
-  <div class="experience-item">
-    <div>
-      <h3>Danone</h3>
-      <p>Procurement and business experience</p>
-    </div>
-    <span>Professional experience</span>
-  </div>
-  <div class="experience-item">
-    <div>
-      <h3>Eastman</h3>
-      <p>Supply Chain and Procurement</p>
-    </div>
-    <span>Professional experience</span>
   </div>
 </section>
 
 <section id="work">
-  <div class="section-label">03 / Selected work</div>
-  <h2>Ideas in action.</h2>
-  <p style="color:#68727d; max-width:550px;">
-    A collection of projects exploring brand strategy,
-    consumer insights, innovation and marketing communications.
-  </p>
+  <div class="container">
+    <div class="section-label">A few things I've worked on</div>
+    <h2 class="section-title">Ideas, insights & action.</h2>
+    <p class="section-intro">
+      I enjoy connecting research with real business questions.
+      These projects reflect different sides of my work, from marketing
+      strategy to consumer research and brand building.
+    </p>
 
-  <div class="projects-grid">
-    <article class="project">
-      <div class="project-art art-one">Panera Bread</div>
-      <div class="project-info">
-        <small>Consumer Insights · Brand Strategy</small>
-        <h3>Understanding value</h3>
-        <p>Exploring how younger consumers define value in the fast-casual dining experience.</p>
-      </div>
-    </article>
+    <div class="work-grid">
+      <article class="work-card">
+        <div class="work-number">01 / MARKETING STRATEGY</div>
+        <h3>Panera Bread</h3>
+        <p>
+          How can a brand turn consumer and market insights into meaningful
+          growth opportunities? Through research and strategic thinking,
+          our team developed go-to-market and IMC recommendations.
+          The proposed strategies were projected to generate $104.7M
+          in incremental annual revenue.
+        </p>
+        <div class="work-type">Consumer insights · Go-to-market · IMC</div>
+      </article>
 
-    <article class="project">
-      <div class="project-art art-two">Long Drink</div>
-      <div class="project-info">
-        <small>Brand Activation · Shopper Marketing</small>
-        <h3>Make it part of the moment</h3>
-        <p>Building brand relevance through consumer occasions, college culture and retail experiences.</p>
-      </div>
-    </article>
+      <article class="work-card">
+        <div class="work-number">02 / CONSUMER RESEARCH</div>
+        <h3>Spiegel Research Center</h3>
+        <p>
+          Exploring the experiences of student-athletes navigating
+          sponsorships and academics. Research focused on the people
+          behind the athlete identity, including the opportunities,
+          pressures, and stories that often go unseen.
+        </p>
+        <div class="work-type">Research · Interviews · Consumer insights</div>
+        <br>
+        <a class="work-link" href="https://spiegel.medill.northwestern.edu/wp-content/uploads/sites/2/2026/10/Spiegel-On-Sports-Report-2026-compressed-compressed.pdf" target="_blank" rel="noopener">
+          READ THE SPIEGEL REPORT ↗
+        </a>
+      </article>
 
-    <article class="project">
-      <div class="project-art art-three">Trader Joe's</div>
-      <div class="project-info">
-        <small>Brand Positioning · Research</small>
-        <h3>The power of differentiation</h3>
-        <p>Exploring how assortment, store experience and brand positioning create a distinctive retail experience.</p>
-      </div>
-    </article>
+      <article class="work-card">
+        <div class="work-number">03 / BRAND BUILDING</div>
+        <h3>Molca</h3>
+        <p>
+          A wine project rooted in Comonfort, Guanajuato. A story about
+          origin, product identity, and the character of a place.
+          Explore how a local vineyard and its story come together
+          through a brand.
+        </p>
+        <div class="work-type">Entrepreneurship · Brand identity · Storytelling</div>
+        <br>
+        <a class="work-link" href="#molca">EXPLORE MOLCA ↗</a>
+      </article>
 
-    <article class="project">
-      <div class="project-art art-four">Keystone Light</div>
-      <div class="project-info">
-        <small>Creative Strategy · Shopper Marketing</small>
-        <h3>Clock out. Weekend on.</h3>
-        <p>Developing a shopper-focused campaign connecting everyday moments with brand experiences.</p>
+      <article class="work-card">
+        <div class="work-number">04 / BUSINESS & INNOVATION</div>
+        <h3>From operations to opportunity</h3>
+        <p>
+          Across Unilever, Danone, and Eastman, I learned how to connect
+          people, processes, and business priorities. That experience
+          continues to shape how I approach strategy and innovation.
+        </p>
+        <div class="work-type">Business strategy · Innovation · Collaboration</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="molca" id="molca">
+  <div class="container">
+    <div class="section-label">An entrepreneurial story</div>
+    <h2 class="section-title">Meet Molca.</h2>
+    <p class="section-intro">
+      Some projects start with a business opportunity. Others start
+      with a place, a story, and an idea worth bringing to life.
+    </p>
+
+    <div class="molca-grid">
+      <div class="molca-photo">
+        <img src="assets/molca-bottle.jpg" alt="Molca Cabernet Franc wine bottle">
       </div>
-    </article>
+
+      <div class="molca-copy">
+        <div class="eyebrow">Comonfort, Guanajuato · Mexico</div>
+        <h3 style="font-size:32px;">A wine with a sense of place.</h3>
+        <p>
+          Nestled among volcanic stone mountains in Comonfort, a town
+          known for its handmade stone molcajetes, Molca is connected
+          to the character of its land.
+        </p>
+        <p>
+          Its vineyard receives sunlight from sunrise to sunset.
+          The mineral-rich, porous soil gives the grapes a distinctive
+          character. Even the name carries a connection to the region:
+          molcajetes, tradition, and a sense of authenticity.
+        </p>
+        <p>
+          For me, Molca is an opportunity to explore the world of
+          entrepreneurship and brand building through a product
+          with a story worth sharing.
+        </p>
+
+        <div class="molca-stats">
+          <div><strong>70%</strong><span>Cabernet Franc</span></div>
+          <div><strong>20%</strong><span>Cabernet Sauvignon</span></div>
+          <div><strong>10%</strong><span>Malbec</span></div>
+        </div>
+        <br>
+        <a class="button button-outline" href="https://www.vinomolca.com/" target="_blank" rel="noopener">
+          DISCOVER MOLCA ↗
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="brands" id="brands">
+  <div class="container">
+    <div class="section-label">Part of my journey</div>
+    <h2 class="section-title">Brands & businesses I've worked with.</h2>
+    <p class="section-intro" style="margin:0 auto;">
+      Different industries, teams, and challenges have shaped the way
+      I think about business, collaboration, and growth.
+    </p>
+
+    <div class="brand-list">
+      <div class="brand-item">UNILEVER</div>
+      <div class="brand-item">DANONE</div>
+      <div class="brand-item">EASTMAN</div>
+      <div class="brand-item">PANERA BREAD</div>
+      <div class="brand-item">MOLCA</div>
+    </div>
+  </div>
+</section>
+
+<section id="beyond">
+  <div class="container">
+    <div class="section-label">Beyond the job titles</div>
+    <h2 class="section-title">What else shapes my perspective.</h2>
+
+    <div class="beyond-grid">
+      <div class="beyond-card">
+        <h3>Learning & exploration</h3>
+        <p>
+          Northwestern University — Master of Science in Integrated
+          Marketing Communications, 2025–2026.
+          Universidad Iberoamericana — Industrial Engineering and
+          Certificate in Social Entrepreneurship, 2016–2020.
+          Also part of MIT SCALE and TREPCAMP programs.
+        </p>
+      </div>
+
+      <div class="beyond-card">
+        <h3>Community & purpose</h3>
+        <p>
+          I've been involved in initiatives focused on sustainability,
+          education, disability inclusion, and community engagement,
+          including CamBIO, PROED, KALIMORI, EarthX, and POP Movement.
+        </p>
+      </div>
+
+      <div class="beyond-card">
+        <h3>Research & curiosity</h3>
+        <p>
+          My experience with the Spiegel Research Center has strengthened
+          my interest in understanding people, behavior, and the stories
+          behind the choices we make.
+        </p>
+      </div>
+
+      <div class="beyond-card">
+        <h3>A few things I bring</h3>
+        <p>
+          A mix of analytical thinking, curiosity, collaboration,
+          storytelling, and the ability to connect different perspectives.
+          I enjoy asking questions and finding new ways forward.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="skills">
-  <div class="section-label">04 / What I bring</div>
-  <h2>A little bit of everything.</h2>
-  <p style="color:#56616c; max-width:570px;">
-    I enjoy connecting the dots between business, consumers
-    and creativity.
-  </p>
-  <div class="skills-list">
-    <span>Brand Strategy</span>
-    <span>Consumer Insights</span>
-    <span>Innovation</span>
-    <span>Marketing Communications</span>
-    <span>Campaign Development</span>
-    <span>Shopper Marketing</span>
-    <span>Storytelling</span>
-    <span>Research & Analytics</span>
+  <div class="container">
+    <div class="section-label">Tools & languages</div>
+    <h2 class="section-title">A toolkit that keeps growing.</h2>
+    <div class="skills-list">
+      <span class="skill">Consumer Insights</span>
+      <span class="skill">Marketing Strategy</span>
+      <span class="skill">Brand Development</span>
+      <span class="skill">Innovation</span>
+      <span class="skill">Go-to-market Strategy</span>
+      <span class="skill">SAP</span>
+      <span class="skill">Salesforce</span>
+      <span class="skill">Pega</span>
+      <span class="skill">Google Ads</span>
+      <span class="skill">Circana</span>
+      <span class="skill">Simple Analytics</span>
+      <span class="skill">Spanish</span>
+      <span class="skill">English</span>
+      <span class="skill">German</span>
+      <span class="skill">French</span>
+    </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="section-label">05 / Let's connect</div>
-  <h2>Good ideas start with a conversation.</h2>
-  <p>Interested in working together or just exchanging ideas? I'd love to hear from you.</p>
-  <div class="contact-links">
-    <a href="mailto:YOUR-EMAIL">Email me ↗</a>
-    <a href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
+  <div class="container">
+    <div class="section-label">Let's connect</div>
+    <h2 class="section-title">Good ideas start with a conversation.</h2>
+    <p>
+      I'm always happy to connect with people who are curious,
+      creative, and excited about making things happen.
+    </p>
+    <a class="button" href="mailto:sofiavado@outlook.es">SAY HELLO</a>
+    <p style="margin-top:24px;">
+      <a href="https://www.linkedin.com/in/sofia-vallejo-11879b1a1/" target="_blank" rel="noopener">
+        FIND ME ON LINKEDIN ↗
+      </a>
+    </p>
   </div>
 </section>
 
 <footer>
-  © 2026 Sofia Vallejo · Made with curiosity and a little creativity.
+  <span>© 2026 Sofía Vallejo. Made with curiosity.</span>
+  <a href="#home">BACK TO TOP ↑</a>
 </footer>
 
 </body>
 </html>
+
+  
