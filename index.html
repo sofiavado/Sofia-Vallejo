@@ -23,6 +23,7 @@
   --muted:#647d99;
   --line:#d6e2ef;
 }
+
 * {box-sizing:border-box}
 html {scroll-behavior:smooth}
 body {
@@ -112,8 +113,22 @@ header {
   font-size:13px;
   font-weight:600;
 }
-.navlinks a {transition:color .2s}
+.navlinks a {
+  position:relative;
+  transition:color .25s ease;
+}
+.navlinks a:after {
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0;
+  height:2px;
+  background:var(--blue-light);
+  transition:width .3s ease;
+}
 .navlinks a:hover {color:var(--blue-light)}
+.navlinks a:hover:after {width:100%}
 
 /* HERO */
 .hero {
@@ -167,14 +182,15 @@ header {
   font-size:14px;
   font-weight:700;
   letter-spacing:.04em;
-  transition:all .25s ease;
+  transition:all .3s cubic-bezier(.2,.7,.2,1);
 }
 .btn.primary {background:var(--blue-dark);color:white}
 .btn:hover {
   background:var(--blue-light);
   color:white;
   border-color:var(--blue-light);
-  transform:translateY(-3px);
+  transform:translateY(-4px);
+  box-shadow:0 8px 18px #18345220;
 }
 
 /* ABOUT */
@@ -260,11 +276,12 @@ header {
   font-family:'League Spartan',sans-serif;
   font-size:20px;
   font-weight:600;
-  transition:background .25s,transform .25s;
+  transition:background .3s ease,transform .3s ease,border-color .3s ease;
 }
 .looking-item:hover {
   background:#ffffff16;
-  transform:translateY(-4px);
+  border-color:#ffffff90;
+  transform:translateY(-5px);
 }
 .looking-item span {
   color:#b9d5f5;
@@ -297,7 +314,7 @@ header {
   width:0;
   height:3px;
   background:var(--blue-light);
-  transition:width 1.8s ease;
+  transition:width 1.8s cubic-bezier(.2,.7,.2,1);
 }
 .roadmap.in-view:after {width:92%}
 .stop {position:relative;z-index:1}
@@ -314,6 +331,11 @@ header {
   font-size:12px;
   font-weight:700;
   margin-bottom:16px;
+  transition:transform .4s ease,background .4s ease;
+}
+.stop:hover .dot {
+  transform:scale(1.13);
+  background:var(--blue-light);
 }
 .stop:nth-child(even) .dot {background:var(--blue)}
 .year {color:var(--blue);font-size:12px;font-weight:700}
@@ -338,7 +360,7 @@ header {
   gap:30px;
   padding:22px 0;
   border-bottom:1px solid var(--line);
-  transition:padding .25s;
+  transition:padding .3s ease;
 }
 .role:hover {padding-left:8px}
 .role-meta {
@@ -404,12 +426,12 @@ header {
   min-height:220px;
   display:flex;
   flex-direction:column;
-  transition:transform .3s,border-color .3s,box-shadow .3s;
+  transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
 }
 .project:hover {
-  transform:translateY(-6px);
+  transform:translateY(-7px);
   border-color:var(--blue);
-  box-shadow:0 14px 30px #395f9215;
+  box-shadow:0 14px 30px #395f9220;
 }
 .project-number {
   color:var(--blue);
@@ -442,9 +464,12 @@ header {
   background:var(--ice);
   border-top:4px solid var(--blue);
   padding:21px;
-  transition:transform .25s;
+  transition:transform .3s ease,box-shadow .3s ease;
 }
-.passion:hover {transform:translateY(-5px)}
+.passion:hover {
+  transform:translateY(-6px);
+  box-shadow:0 10px 24px #395f9215;
+}
 .passion-symbol {color:var(--blue);font-size:25px;margin-bottom:8px}
 .passion h3 {font-size:21px}
 .passion p {color:var(--muted);font-size:12px;margin:0}
@@ -476,6 +501,11 @@ header {
   padding:6px 10px;
   font-size:11px;
   font-weight:500;
+  transition:background .25s ease,transform .25s ease;
+}
+.skill:hover {
+  background:var(--pale);
+  transform:translateY(-2px);
 }
 .languages {
   background:var(--pale);
@@ -508,7 +538,9 @@ header {
   font-family:'League Spartan',sans-serif;
   font-size:16px;
   font-weight:600;
+  transition:color .25s ease;
 }
+.contact-links a:hover {color:#b9d5f5}
 footer {
   background:#294a75;
   color:#d9e8f8;
@@ -522,20 +554,39 @@ footer .wrap {
   flex-wrap:wrap;
 }
 
-/* SCROLL ANIMATIONS */
+/* MOTION */
 .reveal {
   opacity:0;
-  transform:translateY(22px);
-  transition:opacity .7s ease,transform .7s ease;
+  transform:translateY(26px);
+  filter:blur(3px);
+  transition:
+    opacity .8s ease,
+    transform .8s cubic-bezier(.2,.7,.2,1),
+    filter .8s ease;
+  transition-delay:var(--reveal-delay,0ms);
 }
-.reveal.visible {opacity:1;transform:translateY(0)}
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+  filter:blur(0);
+}
+.hero-copy.reveal {transform:translateY(30px)}
+.hero-photo.reveal {transform:translateY(30px) scale(.98)}
+.hero-copy.reveal.visible,
+.hero-photo.reveal.visible {transform:translateY(0) scale(1)}
+
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}
   *,*:before,*:after {
     animation-duration:.01ms !important;
     transition-duration:.01ms !important;
+    transition-delay:0ms !important;
   }
-  .reveal {opacity:1;transform:none}
+  .reveal {
+    opacity:1;
+    transform:none;
+    filter:none;
+  }
 }
 
 /* RESPONSIVE */
@@ -577,7 +628,6 @@ footer .wrap {
 </head>
 
 <body>
-
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home">SOFÍA VALLEJO</a>
@@ -594,8 +644,6 @@ footer .wrap {
 </header>
 
 <main>
-
-<!-- HERO -->
 <section class="hero" id="home">
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
@@ -614,7 +662,6 @@ footer .wrap {
   </div>
 </section>
 
-<!-- ABOUT -->
 <section class="section" id="about">
   <div class="wrap about-grid">
     <aside class="about-note reveal">
@@ -623,14 +670,12 @@ footer .wrap {
       <p>At least, that's what Adobe's Creativity Test says. And honestly, I couldn't agree more.</p>
       <p>I like questioning the obvious, connecting unexpected dots and spending time with what I call <strong style="color:white">rainbow people</strong>.</p>
     </aside>
-
     <div class="story reveal">
       <div class="eyebrow">My story</div>
       <h2>Always asking why.</h2>
       <p>As a kid, I wondered why the sun had to be yellow. Supermarket trips were never just grocery runs; I was busy looking at brands, packaging and why people picked one product over another. Years later, during my exchange in Germany, my best friend and I cleared the shelves of a Milka chocolate bar because we were convinced it was a limited edition. We were very committed to the idea.</p>
       <p>I studied Industrial Engineering because I wanted to understand how businesses work. Along the way, I found myself drawn to brands, innovation and the creative side of business. That eventually led me to Northwestern and a Master's in Integrated Marketing Communications.</p>
       <p>Today, I enjoy bringing my analytical side and creative thinking together. I love a good challenge, working with people who see things differently and being part of a team that makes things happen.</p>
-
       <div class="mottos">
         <div class="motto">
           <small>My motto #1</small>
@@ -645,7 +690,6 @@ footer .wrap {
   </div>
 </section>
 
-<!-- NEXT STEP -->
 <section class="section looking" id="looking">
   <div class="wrap looking-grid">
     <div class="reveal">
@@ -663,7 +707,6 @@ footer .wrap {
   </div>
 </section>
 
-<!-- JOURNEY -->
 <section class="section alt" id="journey">
   <div class="wrap">
     <div class="roadmap-intro reveal">
@@ -671,7 +714,6 @@ footer .wrap {
       <h2>From systems to stories.</h2>
       <p class="lead">Different roles, new places and plenty of lessons along the way.</p>
     </div>
-
     <div class="roadmap">
       <article class="stop">
         <div class="dot">01</div>
@@ -704,12 +746,10 @@ footer .wrap {
         <p>Panera · Marketing consulting · Consumer-driven growth opportunities.</p>
       </article>
     </div>
-
     <div class="roadmap-note reveal">One thing has stayed the same: I enjoy bringing people together and helping good ideas move forward.</div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section class="section" id="experience">
   <div class="wrap">
     <div class="experience-intro reveal">
@@ -717,9 +757,7 @@ footer .wrap {
       <h2>Big challenges. Bigger lessons.</h2>
       <p class="lead">I've learned something different from every role. Some lessons came from the work itself; others came from the people I worked with and the challenges we figured out together.</p>
     </div>
-
     <div class="role-list">
-
       <article class="role reveal">
         <div class="role-meta">JUN 2026 — AUG 2026<span>Chicago, USA</span></div>
         <div>
@@ -729,7 +767,6 @@ footer .wrap {
           <div class="role-growth"><strong>What I developed:</strong> Client communication · Teamwork · Strategic thinking · Seeing a problem from the customer's point of view</div>
         </div>
       </article>
-
       <article class="role reveal">
         <div class="role-meta">2025 — 2026<span>Evanston, USA</span></div>
         <div>
@@ -739,7 +776,6 @@ footer .wrap {
           <div class="role-growth"><strong>What I developed:</strong> Active listening · Empathy · Interviewing · Turning people's stories into useful insights</div>
         </div>
       </article>
-
       <article class="role reveal">
         <div class="role-meta">NOV 2023 — SEP 2025<span>Mexico City, Mexico</span></div>
         <div>
@@ -749,7 +785,6 @@ footer .wrap {
           <div class="role-growth"><strong>What I developed:</strong> Cross-functional leadership · Stakeholder management · Adaptability · Getting people on the same page</div>
         </div>
       </article>
-
       <article class="role reveal">
         <div class="role-meta">MAY 2022 — OCT 2023<span>Mexico City, Mexico</span></div>
         <div>
@@ -759,7 +794,6 @@ footer .wrap {
           <div class="role-growth"><strong>What I developed:</strong> Relationship building · Taking initiative · Collaboration · Creative problem-solving</div>
         </div>
       </article>
-
       <article class="role reveal">
         <div class="role-meta">NOV 2020 — MAY 2022<span>Mexico</span></div>
         <div>
@@ -769,7 +803,6 @@ footer .wrap {
           <div class="role-growth"><strong>What I developed:</strong> Negotiation · Ownership · Finding ways to improve processes · Building relationships from the ground up</div>
         </div>
       </article>
-
       <article class="role reveal">
         <div class="role-meta">OCT 2019 — NOV 2020<span>Mexico City, Mexico</span></div>
         <div>
@@ -779,9 +812,7 @@ footer .wrap {
           <div class="role-growth"><strong>What I developed:</strong> Communication · Organization · Working with different teams · Learning by doing</div>
         </div>
       </article>
-
     </div>
-
     <div class="manifesto reveal">
       <div class="eyebrow">How I approach challenges</div>
       <h3>I believe great things happen when people come together with a shared purpose.</h3>
@@ -790,13 +821,11 @@ footer .wrap {
   </div>
 </section>
 
-<!-- SELECTED WORK -->
 <section class="section alt" id="work">
   <div class="wrap">
     <div class="eyebrow reveal">A few things I've worked on</div>
     <h2 class="reveal">Ideas, insights & action.</h2>
     <p class="lead reveal">A mix of projects that have let me explore brands, people and the questions behind business decisions.</p>
-
     <div class="projects">
       <article class="project reveal">
         <div class="project-number">01 / MARKETING STRATEGY</div>
@@ -804,21 +833,18 @@ footer .wrap {
         <p>Working with consumer and market research to understand what value means to customers and where Panera could find new growth opportunities. The work informed go-to-market and integrated marketing recommendations.</p>
         <div class="tags">Consumer insights · Go-to-market · IMC</div>
       </article>
-
       <article class="project reveal">
         <div class="project-number">02 / CONSUMER RESEARCH</div>
         <h3>Spiegel Research Center</h3>
         <p>A closer look at student-athletes and what life is like beyond the game. Through interviews, we explored sponsorships, personal branding, academics and the parts of their experience people don't always see.</p>
         <div class="tags">Research · Interviews · Consumer insights</div>
       </article>
-
       <article class="project reveal">
         <div class="project-number">03 / BRAND STORYTELLING</div>
         <h3>Molca</h3>
         <p>A family wine project inspired by our shared love of wine and our Mexican roots. For me, it's about family, staying connected to where we come from and sharing something that means a lot to us.</p>
         <div class="tags">Family · Mexican roots · Brand storytelling</div>
       </article>
-
       <article class="project reveal">
         <div class="project-number">04 / BUSINESS & INNOVATION</div>
         <h3>From operations to opportunity</h3>
@@ -829,7 +855,6 @@ footer .wrap {
   </div>
 </section>
 
-<!-- EDUCATION -->
 <section class="section" id="education">
   <div class="wrap">
     <div class="section-intro reveal">
@@ -851,14 +876,12 @@ footer .wrap {
   </div>
 </section>
 
-<!-- BEYOND WORK -->
 <section class="section alt" id="beyond">
   <div class="wrap">
     <div class="section-intro reveal">
       <div class="eyebrow">Beyond the job titles</div>
       <h2>What else shapes my perspective.</h2>
     </div>
-
     <div class="passions">
       <article class="passion reveal">
         <div class="passion-symbol">♡</div>
@@ -876,18 +899,15 @@ footer .wrap {
         <p>Empathy, respect, optimism and ownership are important to me. I try to bring them into the way I work, the way I treat people and the way I show up every day.</p>
       </article>
     </div>
-
     <div class="community reveal">
       <div class="eyebrow">Community & volunteering</div>
       <h3>Making room for different perspectives.</h3>
       <p>CamBIO · PROED · KALIMORI · EarthX · POP Movement</p>
     </div>
-
     <div class="section-intro reveal" style="margin-top:38px;margin-bottom:18px">
       <div class="eyebrow">What I bring to the table</div>
       <h2 style="font-size:36px">Skills & tools.</h2>
     </div>
-
     <div class="skills-grid">
       <div class="skill-group reveal">
         <h3>Strategic & Marketing</h3>
@@ -901,7 +921,6 @@ footer .wrap {
           <span class="skill">Storytelling</span>
         </div>
       </div>
-
       <div class="skill-group reveal">
         <h3>Analytical & Technical</h3>
         <div class="skills">
@@ -917,7 +936,6 @@ footer .wrap {
           <span class="skill">Google Ads</span>
         </div>
       </div>
-
       <div class="skill-group reveal">
         <h3>People & Leadership</h3>
         <div class="skills">
@@ -931,7 +949,6 @@ footer .wrap {
           <span class="skill">Adaptability</span>
         </div>
       </div>
-
       <div class="skill-group reveal">
         <h3>How I show up</h3>
         <div class="skills">
@@ -950,7 +967,6 @@ footer .wrap {
         </div>
       </div>
     </div>
-
     <div class="languages reveal">
       <div class="eyebrow">Languages</div>
       <p><strong>Spanish</strong> Native &nbsp; · &nbsp; <strong>English</strong> Fluent &nbsp; · &nbsp; <strong>German</strong> Fluent &nbsp; · &nbsp; <strong>French</strong> Basic</p>
@@ -958,7 +974,6 @@ footer .wrap {
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap reveal">
     <div class="eyebrow">Let's connect</div>
@@ -971,7 +986,6 @@ footer .wrap {
     </div>
   </div>
 </section>
-
 </main>
 
 <footer>
@@ -993,9 +1007,15 @@ if ('IntersectionObserver' in window) {
         observer.unobserve(entry.target);
       }
     });
-  }, {threshold:0.12});
+  }, {
+    threshold:0.12,
+    rootMargin:'0px 0px -35px 0px'
+  });
 
-  revealItems.forEach(item => observer.observe(item));
+  revealItems.forEach((item,index) => {
+    item.style.setProperty('--reveal-delay', `${(index % 3) * 100}ms`);
+    observer.observe(item);
+  });
 
   if (roadmap) {
     const roadmapObserver = new IntersectionObserver((entries) => {
@@ -1013,6 +1033,5 @@ if ('IntersectionObserver' in window) {
   if (roadmap) roadmap.classList.add('in-view');
 }
 </script>
-
 </body>
 </html>
