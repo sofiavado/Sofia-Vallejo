@@ -4,130 +4,190 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sofia Vallejo | Visionary by Nature · Business & Marketing</title>
-<meta name="description" content="Sofia Vallejo — curious by nature, driven by big ideas, connecting people, business and creativity.">
+<title>Sofia Vallejo | Marketing, Strategy & Innovation</title>
+<meta name="description" content="Sofia Vallejo — connecting consumer insights, creativity and business strategy.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --navy:#102C50;
-  --blue:#244F7C;
-  --mid:#7194B6;
-  --soft:#DCE8F2;
-  --ice:#F2F7FB;
-  --white:#FFFFFF;
+  --blue-dark:#395f92;
+  --blue:#457fcb;
+  --blue-light:#2c7be1;
+  --ice:#f2f7fc;
+  --pale:#e8f0fa;
+  --white:#ffffff;
   --ink:#183452;
-  --muted:#667E96;
-  --line:#D3E0EB;
+  --muted:#647d99;
+  --line:#d6e2ef;
 }
+
 * {box-sizing:border-box}
 html {scroll-behavior:smooth}
 body {
   margin:0;
   color:var(--ink);
-  font-family:"Century Gothic",Manrope,Arial,sans-serif;
-  font-size:16px;
+  background:var(--white);
+  font-family:'Poppins',sans-serif;
+  font-size:15px;
   line-height:1.75;
 }
 a {color:inherit;text-decoration:none}
-strong {font-weight:800;color:var(--navy)}
-.wrap {width:min(1160px,calc(100% - 48px));margin:auto}
-.eyebrow {
-  color:var(--mid);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:.18em;
-  text-transform:uppercase;
+img {max-width:100%;display:block}
+strong {font-weight:700;color:var(--blue-dark)}
+.wrap {width:min(1160px,calc(100% - 56px));margin:auto}
+section {scroll-margin-top:85px}
+.section {padding:88px 0}
+.alt {background:var(--ice)}
+
+h1,h2,h3,.brand,.eyebrow,.btn,.navlinks {
+  font-family:'League Spartan',sans-serif;
 }
 h1,h2,h3,p {margin-top:0}
 h1 {
-  color:var(--navy);
-  font-size:clamp(48px,7vw,82px);
-  line-height:1.05;
-  letter-spacing:-.055em;
+  color:var(--blue-dark);
+  font-size:clamp(58px,8vw,100px);
+  line-height:.98;
+  letter-spacing:-.035em;
   margin:20px 0;
 }
 h2 {
-  color:var(--navy);
-  font-size:clamp(36px,5vw,56px);
-  line-height:1.12;
-  letter-spacing:-.045em;
+  color:var(--blue-dark);
+  font-size:clamp(39px,5vw,61px);
+  line-height:1.04;
+  letter-spacing:-.025em;
   margin:12px 0 22px;
 }
-h3 {color:var(--navy);font-size:23px;line-height:1.3;margin:0 0 12px}
-.lead {font-size:20px;color:var(--blue);font-weight:700;line-height:1.6}
+h3 {
+  color:var(--blue-dark);
+  font-size:25px;
+  line-height:1.2;
+  margin:0 0 12px;
+}
+.eyebrow {
+  color:var(--blue);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.lead {
+  color:var(--blue-dark);
+  font-size:19px;
+  font-weight:500;
+  line-height:1.65;
+}
 .muted {color:var(--muted)}
-section {scroll-margin-top:80px}
-.section {padding:100px 0}
-.alt {background:var(--ice)}
+.section-intro {max-width:760px;margin-bottom:42px}
 
 /* NAVIGATION */
 header {
-  height:76px;
-  display:flex;
-  align-items:center;
-  background:white;
-  border-bottom:1px solid var(--line);
   position:sticky;
   top:0;
-  z-index:10;
+  z-index:20;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
 }
-.nav {display:flex;justify-content:space-between;align-items:center;gap:20px}
-.brand {font-weight:800;font-size:19px;color:var(--navy);letter-spacing:.03em}
+.nav {
+  min-height:74px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+}
+.brand {
+  color:var(--blue-dark);
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
 .navlinks {
-  display:flex;gap:23px;
-  font-size:10px;font-weight:800;
-  letter-spacing:.08em;text-transform:uppercase;
-  color:var(--blue);
+  display:flex;
+  flex-wrap:wrap;
+  gap:23px;
+  color:var(--blue-dark);
+  font-size:13px;
+  font-weight:600;
 }
-.navlinks a:hover {color:var(--mid)}
+.navlinks a {transition:color .2s}
+.navlinks a:hover {color:var(--blue-light)}
 
 /* HERO */
 .hero {
-  background:linear-gradient(120deg,var(--ice),#E3EEF7);
-  padding:78px 0 88px;
+  position:relative;
   overflow:hidden;
+  background:var(--ice);
+  padding:78px 0 90px;
+}
+.hero:after {
+  content:"";
+  position:absolute;
+  width:430px;
+  height:430px;
+  border:1px solid #457fcb35;
+  border-radius:50%;
+  right:-180px;
+  top:-190px;
+  pointer-events:none;
 }
 .hero-grid {
   display:grid;
   grid-template-columns:1.15fr .85fr;
-  gap:60px;
   align-items:center;
+  gap:70px;
 }
-.hero-copy p {color:var(--muted);font-size:18px;max-width:620px}
-.hero-copy .lead {margin:25px 0 18px}
-.hero-photo {max-width:430px;margin-left:auto}
+.hero-copy {position:relative;z-index:1}
+.hero h1 span {color:var(--blue-light)}
+.hero .lead {max-width:570px;margin:24px 0 15px}
+.hero-copy p {
+  max-width:570px;
+  color:var(--muted);
+  font-size:16px;
+}
+.hero-photo {
+  width:min(100%,420px);
+  margin-left:auto;
+  position:relative;
+}
 .hero-photo img {
-  display:block;
   width:100%;
   height:530px;
   object-fit:cover;
   object-position:center 25%;
-  box-shadow:20px 20px 0 var(--soft);
+  border-radius:2px;
+  box-shadow:18px 18px 0 var(--blue-dark);
 }
 .photo-caption {
   text-align:right;
-  color:var(--muted);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:.13em;
-  text-transform:uppercase;
   margin-top:25px;
+  color:var(--blue-dark);
+  font-family:'League Spartan',sans-serif;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.08em;
 }
 .actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn {
   display:inline-block;
-  padding:13px 21px;
-  border:1px solid var(--navy);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:.08em;
-  text-transform:uppercase;
+  padding:13px 22px;
+  border:1px solid var(--blue-dark);
+  color:var(--blue-dark);
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.04em;
+  transition:all .25s ease;
 }
-.btn.primary {background:var(--navy);color:white}
-.btn:hover {background:var(--blue);color:white}
+.btn.primary {background:var(--blue-dark);color:white}
+.btn:hover {
+  background:var(--blue-light);
+  color:white;
+  border-color:var(--blue-light);
+  transform:translateY(-3px);
+}
 
 /* ABOUT */
 .about-grid {
@@ -136,336 +196,392 @@ header {
   gap:65px;
   align-items:start;
 }
-.quote-card {background:var(--navy);color:white;padding:35px}
-.quote-card .eyebrow {color:#AFC9E0}
-.quote-card h3 {font-size:29px;color:white}
-.quote-card p {color:#DCE8F2}
-.story p {font-size:17px;color:var(--muted);margin-bottom:20px}
-.story strong {color:var(--navy)}
+.about-note {
+  background:var(--blue-dark);
+  color:white;
+  padding:34px;
+  position:relative;
+}
+.about-note:after {
+  content:"";
+  position:absolute;
+  width:75px;
+  height:5px;
+  background:var(--blue-light);
+  bottom:0;
+  left:34px;
+}
+.about-note .eyebrow {color:#b9d5f5}
+.about-note h3 {font-size:35px;color:white;margin:14px 0}
+.about-note p {color:#e3edfa;font-size:15px}
+.story p {color:var(--muted);font-size:15px;margin-bottom:17px}
 .mottos {
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:14px;
-  margin-top:28px;
+  gap:12px;
+  margin-top:24px;
 }
 .motto {
   background:var(--ice);
-  padding:20px;
-  border-left:3px solid var(--mid);
-  color:var(--navy);
-  font-weight:800;
-  line-height:1.5;
+  border-left:4px solid var(--blue);
+  padding:17px;
+  color:var(--blue-dark);
+  font-weight:600;
+  font-size:14px;
+  line-height:1.55;
 }
 .motto small {
   display:block;
-  color:var(--mid);
-  font-size:10px;
-  letter-spacing:.12em;
+  color:var(--blue);
+  font-family:'League Spartan',sans-serif;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.1em;
   text-transform:uppercase;
-  margin-bottom:8px;
+  margin-bottom:7px;
 }
 
-/* JOURNEY ROADMAP */
-.roadmap-intro {max-width:760px;margin-bottom:50px}
+/* WHAT I'M LOOKING FOR */
+.looking {
+  background:var(--blue-dark);
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+.looking-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.looking h2 {color:white;max-width:570px}
+.looking .eyebrow {color:#b9d5f5}
+.looking p {color:#e3edfa;font-size:16px}
+.looking-list {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.looking-item {
+  border:1px solid #ffffff45;
+  padding:20px;
+  min-height:100px;
+  display:flex;
+  align-items:center;
+  color:white;
+  font-family:'League Spartan',sans-serif;
+  font-size:21px;
+  font-weight:600;
+  transition:background .25s,transform .25s;
+}
+.looking-item:hover {
+  background:#ffffff16;
+  transform:translateY(-4px);
+}
+.looking-item span {
+  color:#b9d5f5;
+  font-size:13px;
+  margin-right:12px;
+}
+
+/* JOURNEY */
+.roadmap-intro {max-width:730px;margin-bottom:45px}
 .roadmap {
   display:grid;
   grid-template-columns:repeat(5,1fr);
-  gap:16px;
+  gap:20px;
   position:relative;
 }
 .roadmap:before {
   content:"";
   position:absolute;
-  top:23px;
-  left:5%;
-  right:5%;
+  top:22px;
+  left:4%;
+  right:4%;
   height:3px;
   background:var(--line);
 }
-.stop {position:relative}
-.dot {
-  width:48px;height:48px;
-  display:grid;place-items:center;
-  background:var(--navy);
-  color:white;
-  border:8px solid #E4EEF6;
-  border-radius:50%;
-  position:relative;
-  z-index:1;
-  font-size:11px;
-  font-weight:800;
-  margin-bottom:20px;
-}
-.stop:nth-child(even) .dot {background:var(--mid)}
-.year {font-size:11px;color:var(--mid);font-weight:800;letter-spacing:.1em}
-.stop h3 {font-size:17px;margin:7px 0}
-.stop p {font-size:13px;color:var(--muted);line-height:1.6}
-.roadmap-note {
-  background:white;
-  border-left:4px solid var(--mid);
-  color:var(--blue);
-  padding:18px 22px;
-  margin-top:30px;
-  font-weight:700;
-}
-
-/* EXPERIENCE */
-.experience-intro {max-width:760px;margin-bottom:42px}
-.role-list {border-top:1px solid var(--line)}
-.role {
-  display:grid;
-  grid-template-columns:190px 1fr;
-  gap:35px;
-  padding:36px 0;
-  border-bottom:1px solid var(--line);
-}
-.role-meta {font-size:12px;color:var(--mid);font-weight:800}
-.role-meta span {
-  display:block;
-  color:var(--muted);
-  font-weight:600;
-  margin-top:7px;
-}
-.role-sub {
-  font-size:11px;
-  font-weight:800;
-  color:var(--blue);
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  margin-bottom:15px;
-}
-.role p {color:var(--muted);font-size:15px}
-.role-details {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:13px;
-}
-.detail {
-  padding:16px;
-  background:var(--ice);
-  border:1px solid var(--line);
-}
-.detail b {
-  display:block;
-  color:var(--blue);
-  font-size:10px;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  margin-bottom:5px;
-}
-.detail span {font-size:13px;color:var(--muted);line-height:1.6}
-
-/* WORK */
-.projects {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:18px;
-  margin-top:38px;
-}
-.project {
-  padding:29px;
-  border:1px solid var(--line);
-  background:white;
-  min-height:255px;
-  display:flex;
-  flex-direction:column;
-  transition:.2s;
-}
-.project:hover {
-  border-color:var(--mid);
-  transform:translateY(-4px);
-}
-.project-number {
-  font-size:11px;
-  color:var(--mid);
-  font-weight:800;
-  letter-spacing:.14em;
-  margin-bottom:20px;
-}
-.project p {font-size:14px;color:var(--muted)}
-.tags {
-  margin-top:auto;
-  font-size:10px;
-  color:var(--blue);
-  font-weight:800;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-}
-
-/* EDUCATION */
-.education-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
-  margin-top:35px;
-}
-.education-card {
-  padding:25px;
-  border:1px solid var(--line);
-  background:white;
-}
-.education-card .date {
-  color:var(--mid);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:.1em;
-}
-.education-card h3 {margin-top:10px}
-.education-card p {font-size:14px;color:var(--muted);margin-bottom:0}
-.certificate-placeholder {
-  border:1px dashed var(--mid);
-  padding:20px;
-  color:var(--muted);
-  font-size:13px;
-  margin-top:15px;
-}
-
-/* MOLCA */
-.molca {
-  background:var(--navy);
-  color:white;
-}
-.molca h2,.molca h3 {color:white}
-.molca .eyebrow {color:#AFC9E0}
-.molca .lead,.molca p {color:#DCE8F2}
-.molca-grid {
-  display:grid;
-  grid-template-columns:.85fr 1.15fr;
-  gap:55px;
-  align-items:center;
-}
-.molca-art {
-  min-height:370px;
-  background:linear-gradient(145deg,#244F7C,#7898B8);
-  display:grid;
-  place-items:center;
-  position:relative;
-  overflow:hidden;
-}
-.molca-art:before,.molca-art:after {
+.roadmap:after {
   content:"";
   position:absolute;
-  border:1px solid #ffffff66;
-  width:270px;height:270px;
-  border-radius:50%;
+  top:22px;
+  left:4%;
+  width:0;
+  height:3px;
+  background:var(--blue-light);
+  transition:width 1.8s ease;
 }
-.molca-art:after {width:350px;height:350px}
-.molca-word {
-  font-size:clamp(42px,6vw,68px);
-  letter-spacing:.14em;
-  font-weight:800;
-  z-index:1;
-}
-.molca-copy p {font-size:15px}
-.molca-values {display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
-.molca-values span {
-  border:1px solid #7899B8;
-  padding:8px 11px;
-  font-size:10px;
-  letter-spacing:.08em;
-  font-weight:800;
-  text-transform:uppercase;
-}
-
-/* BEYOND WORK */
-.passions {
+.roadmap.in-view:after {width:92%}
+.stop {position:relative;z-index:1}
+.dot {
+  width:46px;
+  height:46px;
   display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-  margin-top:35px;
+  place-items:center;
+  border-radius:50%;
+  background:var(--blue-dark);
+  color:white;
+  border:7px solid var(--ice);
+  font-family:'League Spartan',sans-serif;
+  font-size:12px;
+  font-weight:700;
+  margin-bottom:19px;
 }
-.passion {
-  padding:25px;
-  background:var(--ice);
-  border-top:4px solid var(--mid);
-}
-.passion-symbol {font-size:27px;color:var(--mid);font-weight:800}
-.passion h3 {margin:10px 0}
-.passion p {font-size:14px;color:var(--muted);margin:0}
-.community {
-  margin-top:45px;
-  padding:25px;
-  background:var(--ice);
-}
-.community p {color:var(--muted);margin:8px 0 0}
-.skills {display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
-.skill {
-  background:white;
-  border:1px solid var(--line);
-  padding:9px 13px;
+.stop:nth-child(even) .dot {background:var(--blue)}
+.year {
   color:var(--blue);
   font-size:12px;
   font-weight:700;
 }
+.stop h3 {font-size:20px;margin:8px 0}
+.stop p {color:var(--muted);font-size:12px;line-height:1.7}
+.roadmap-note {
+  background:var(--ice);
+  border-left:4px solid var(--blue);
+  padding:17px 22px;
+  margin-top:25px;
+  color:var(--blue-dark);
+  font-size:14px;
+  font-weight:600;
+}
 
-/* STORY, LEADERSHIP & VISUAL HIERARCHY */
-.story h2 {font-size:clamp(38px,4.6vw,58px);max-width:900px}
-.story p {font-size:18px;line-height:1.85}
-.story-highlight {color:var(--navy);font-weight:800;background:linear-gradient(transparent 62%,#DCE8F2 62%)}
-.leadership-note {margin:30px 0;padding:26px 30px;background:var(--navy);color:white;border-left:6px solid var(--mid)}
-.leadership-note p {color:#EAF2F8;margin:0;font-size:18px;line-height:1.75}
-.leadership-note strong {color:white}
-.motto {background:#E8F0F7;border-left:5px solid var(--blue);padding:24px;font-size:17px}
-.detail {padding:23px;background:#EAF2F8;border:1px solid #B8CCDE;border-top:4px solid var(--mid);min-height:132px}
-.detail b {font-size:11px;color:var(--navy);margin-bottom:10px}
-.detail span {font-size:14px;line-height:1.75;color:#526F8D}
-.experience-intro h2 {max-width:900px}
-.experience-manifesto {margin-top:28px;padding:22px 26px;background:var(--ice);border-left:5px solid var(--mid);color:var(--navy);font-size:18px;font-weight:800}
-.passion {min-height:220px;padding:30px;border-top-width:5px}
-.skill-groups {display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
-.skill-group {padding:26px;background:var(--ice);border:1px solid var(--line);border-top:5px solid var(--mid)}
-.skill-group h3 {font-size:20px}
-.skill-group p {font-size:14px;color:var(--muted);margin-bottom:10px}
-.skill-group .skills {margin-top:16px}
-.language-panel {margin-top:20px;padding:25px 28px;background:var(--navy);color:white;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
-.language-panel .eyebrow {color:#AFC9E0}
-.language-list {display:flex;gap:12px;flex-wrap:wrap}
-.language-list span {padding:12px 16px;border:1px solid #7899B8;font-weight:800}
-.language-list small {display:block;color:#AFC9E0;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+/* EXPERIENCE */
+.experience-intro {max-width:780px;margin-bottom:35px}
+.role-list {border-top:1px solid var(--line)}
+.role {
+  display:grid;
+  grid-template-columns:185px 1fr;
+  gap:35px;
+  padding:28px 0;
+  border-bottom:1px solid var(--line);
+  transition:padding .25s;
+}
+.role:hover {padding-left:10px}
+.role-meta {
+  color:var(--blue);
+  font-family:'League Spartan',sans-serif;
+  font-size:14px;
+  font-weight:700;
+}
+.role-meta span {
+  display:block;
+  color:var(--muted);
+  font-family:'Poppins',sans-serif;
+  font-size:12px;
+  font-weight:400;
+  margin-top:6px;
+}
+.role-sub {
+  color:var(--blue);
+  font-family:'League Spartan',sans-serif;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.role p {color:var(--muted);font-size:14px;margin-bottom:0}
+
+/* SELECTED WORK */
+.projects {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  margin-top:34px;
+}
+.project {
+  position:relative;
+  background:white;
+  border:1px solid var(--line);
+  padding:28px;
+  min-height:245px;
+  display:flex;
+  flex-direction:column;
+  transition:transform .3s,border-color .3s,box-shadow .3s;
+}
+.project:hover {
+  transform:translateY(-6px);
+  border-color:var(--blue);
+  box-shadow:0 14px 30px #395f9215;
+}
+.project-number {
+  color:var(--blue);
+  font-family:'League Spartan',sans-serif;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.1em;
+  margin-bottom:18px;
+}
+.project h3 {font-size:28px}
+.project p {color:var(--muted);font-size:14px}
+.tags {
+  margin-top:auto;
+  color:var(--blue-dark);
+  font-family:'League Spartan',sans-serif;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+
+/* EXPERIENCE THAT SHAPED ME */
+.manifesto {
+  background:var(--pale);
+  padding:54px;
+  margin-top:45px;
+  border-left:5px solid var(--blue);
+}
+.manifesto h3 {font-size:30px;max-width:700px}
+.manifesto p {max-width:760px;color:var(--muted);margin:0}
+
+/* BEYOND WORK & SKILLS */
+.passions {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin-top:30px;
+}
+.passion {
+  background:var(--ice);
+  border-top:4px solid var(--blue);
+  padding:24px;
+  transition:transform .25s;
+}
+.passion:hover {transform:translateY(-5px)}
+.passion-symbol {
+  color:var(--blue);
+  font-size:25px;
+  margin-bottom:10px;
+}
+.passion h3 {font-size:22px}
+.passion p {color:var(--muted);font-size:13px;margin:0}
+.community {
+  background:var(--blue-dark);
+  color:white;
+  padding:25px;
+  margin-top:22px;
+}
+.community .eyebrow {color:#b9d5f5}
+.community h3 {color:white;margin-top:8px}
+.community p {color:#e3edfa;font-size:14px;margin:0}
+.skills-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  margin-top:25px;
+}
+.skill-group {
+  border:1px solid var(--line);
+  padding:23px;
+  background:white;
+}
+.skill-group h3 {font-size:21px;margin-bottom:15px}
+.skills {display:flex;flex-wrap:wrap;gap:8px}
+.skill {
+  background:var(--ice);
+  color:var(--blue-dark);
+  padding:7px 11px;
+  font-size:12px;
+  font-weight:500;
+}
+.languages {
+  background:var(--pale);
+  padding:22px;
+  margin-top:18px;
+}
+.languages strong {font-family:'League Spartan',sans-serif;font-size:18px}
+.languages p {margin:8px 0 0;color:var(--blue-dark);font-size:14px}
 
 /* CONTACT */
 .contact {
-  background:var(--navy);
+  background:var(--blue-dark);
   color:white;
   text-align:center;
-  padding:90px 0;
+  padding:88px 0;
 }
+.contact .eyebrow {color:#b9d5f5}
 .contact h2 {color:white;max-width:780px;margin:15px auto}
-.contact p {color:#DCE8F2;max-width:600px;margin:0 auto 25px}
-.contact .btn {background:white;color:var(--navy);border-color:white}
-.contact-links {display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:24px}
-.contact-links a {color:white;font-weight:800;font-size:14px}
-footer {background:#0B203B;color:#AFC9E0;padding:19px 0;font-size:11px}
-footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.contact p {color:#e3edfa;max-width:610px;margin:0 auto 25px}
+.contact .btn {background:white;color:var(--blue-dark);border-color:white}
+.contact-links {
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top:23px;
+}
+.contact-links a {
+  color:white;
+  font-family:'League Spartan',sans-serif;
+  font-size:16px;
+  font-weight:600;
+}
+footer {
+  background:#294a75;
+  color:#d9e8f8;
+  padding:18px 0;
+  font-size:12px;
+}
+footer .wrap {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
 
-/* MOBILE */
-@media(max-width:850px) {
-  .hero-grid,.about-grid,.molca-grid {grid-template-columns:1fr;gap:38px}
-  .hero-photo {margin:auto;max-width:390px}
-  .hero-photo img {height:470px}
-  .roadmap {grid-template-columns:1fr;gap:20px}
-  .roadmap:before {
-    left:23px;right:auto;top:20px;bottom:20px;
+/* SUBTLE SCROLL ANIMATION */
+.reveal {
+  opacity:0;
+  transform:translateY(22px);
+  transition:opacity .7s ease,transform .7s ease;
+}
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*:before,*:after {
+    animation-duration:.01ms !important;
+    transition-duration:.01ms !important;
+  }
+  .reveal {opacity:1;transform:none}
+}
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+  .hero-grid,.about-grid,.looking-grid {grid-template-columns:1fr;gap:40px}
+  .hero-photo {margin:0 auto;max-width:400px}
+  .roadmap {grid-template-columns:1fr;gap:22px}
+  .roadmap:before,.roadmap:after {
+    left:22px;right:auto;top:20px;bottom:20px;
     width:3px;height:auto;
   }
-  .stop {display:grid;grid-template-columns:48px 1fr;column-gap:17px}
+  .roadmap:after {height:0;width:3px}
+  .roadmap.in-view:after {height:calc(100% - 40px);width:3px}
+  .stop {display:grid;grid-template-columns:48px 1fr;column-gap:15px}
   .dot {grid-row:1/4;margin:0}
   .stop .year,.stop h3,.stop p {grid-column:2}
-  .role {grid-template-columns:1fr;gap:9px}
-  .passions {grid-template-columns:1fr}
-  .section {padding:75px 0}
-  .navlinks {gap:11px;font-size:9px}
-  .skill-groups {grid-template-columns:1fr}
+  .stop .year {grid-row:1}
+  .stop h3 {grid-row:2}
+  .stop p {grid-row:3}
+  .role {grid-template-columns:145px 1fr;gap:20px}
+  .nav {align-items:flex-start;flex-direction:column;padding:14px 0}
+  .navlinks {gap:15px}
 }
-@media(max-width:560px) {
-  .wrap {width:calc(100% - 32px)}
-  header {height:auto;padding:14px 0}
-  .nav {align-items:flex-start;flex-direction:column}
-  .navlinks {flex-wrap:wrap}
-  .hero {padding:48px 0}
-  .hero-photo img {height:420px}
-  .mottos,.projects,.education-grid,.role-details {grid-template-columns:1fr}
-  .hero-copy p,.story p {font-size:15px}
+@media(max-width:600px) {
+  .wrap {width:calc(100% - 34px)}
+  .section {padding:65px 0}
+  .hero {padding:52px 0 65px}
+  .hero-photo img {height:430px}
+  h1 {font-size:58px}
+  h2 {font-size:42px}
+  .mottos,.projects,.skills-grid,.looking-list {grid-template-columns:1fr}
+  .passions {grid-template-columns:1fr}
+  .role {grid-template-columns:1fr;gap:10px}
+  .manifesto {padding:28px}
+  .navlinks {font-size:12px;gap:12px}
+  .looking-item {min-height:75px}
 }
 </style>
 </head>
@@ -477,10 +593,10 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
     <a class="brand" href="#home">SOFÍA VALLEJO</a>
     <nav class="navlinks">
       <a href="#about">About</a>
+      <a href="#looking">Next Step</a>
       <a href="#journey">Journey</a>
       <a href="#experience">Experience</a>
       <a href="#work">Selected Work</a>
-      <a href="#education">Education</a>
       <a href="#beyond">Beyond Work</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -492,19 +608,19 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="wrap hero-grid">
-    <div class="hero-copy">
+    <div class="hero-copy reveal">
       <div class="eyebrow">Business · Marketing · Strategy</div>
-      <h1>Visionary by nature.<br>Curious by default.</h1>
+      <h1>Visionary by nature.<br><span>Curious by default.</span></h1>
       <div class="lead">Always thinking about my next BIG idea.</div>
-      <p>I'm Sofia Vallejo, a business and marketing strategist who enjoys connecting ideas, people and business opportunities. I'm naturally curious, energized by new challenges and always looking beyond the obvious.</p>
+      <p>I'm Sofia Vallejo. I connect business thinking, consumer understanding and creativity to turn ideas into meaningful opportunities.</p>
       <div class="actions">
         <a class="btn primary" href="#work">Explore my work</a>
-        <a class="btn" href="#about">Get to know me</a>
+        <a class="btn" href="#contact">Let's connect</a>
       </div>
     </div>
-    <div class="hero-photo">
+    <div class="hero-photo reveal">
       <img src="DSC04421-EDIT.jpg" alt="Sofia Vallejo at her Northwestern graduation">
-      <div class="photo-caption">Curiosity is always part of the journey</div>
+      <div class="photo-caption">Curious by nature. Driven by possibility.</div>
     </div>
   </div>
 </section>
@@ -512,32 +628,19 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 <!-- ABOUT -->
 <section class="section" id="about">
   <div class="wrap about-grid">
-    <aside class="quote-card">
+    <aside class="about-note reveal">
       <div class="eyebrow">A little about me</div>
       <h3>I'm a visionary.</h3>
       <p>At least, that's what Adobe's Creativity Test says. And honestly, I couldn't agree more.</p>
-      <p>I love looking beyond boundaries, questioning the obvious and imagining what else is possible.</p>
+      <p>I love questioning the obvious, connecting unexpected dots and surrounding myself with what I call <strong style="color:white">rainbow people</strong>.</p>
     </aside>
 
-    <div class="story">
+    <div class="story reveal">
       <div class="eyebrow">My story</div>
-      <h2>Curious by nature. Always chasing the next big idea.</h2>
-
-      <p>I've always seen the world through a lens of possibility. I'm naturally curious, constantly questioning the obvious and always thinking about what could be done differently. I'm often the person connecting dots, imagining alternatives and getting excited about the next <strong>BIG idea.</strong></p>
-
-      <p>My curiosity started early. I was the child who questioned why the sun had to be yellow and who turned supermarket trips into little explorations of brands, packaging and product choices. Years later, during my exchange in Germany, my best friend and I once cleared the shelves of a Milka chocolate bar because we thought it was a limited edition. Looking back, perhaps that was my first real encounter with the power of marketing.</p>
-
-      <p>I chose Industrial Engineering to understand how businesses work, but I kept gravitating toward brands, innovation and creative projects. Across my experiences at Unilever, Eastman and Danone, I found myself drawn to the conversations where business, people and creativity came together. That curiosity eventually brought me to Northwestern, where I pursued my Master's in Integrated Marketing Communications.</p>
-
-      <p>Today, I bring together analytical thinking and creativity to connect ideas, people and business opportunities. I'm energized by challenges, motivated by learning and always looking for new ways to grow.</p>
-
-      <p>And I love surrounding myself with what I call <strong class="story-highlight">“rainbow people”</strong> — those who bring energy, enthusiasm and genuine excitement for life. I try to bring that same energy into every room and every team I'm part of.</p>
-
-      <div class="leadership-note">
-        <p><strong>I believe great things happen when people come together with a shared purpose.</strong> I enjoy bringing energy into a room, connecting different perspectives and helping teams turn ideas into action. For me, leadership is not just about taking ownership; it's about creating an environment where people feel motivated, valued and excited to contribute.</p>
-      </div>
-
-      <p><strong>Always curious. Always imagining what's possible. Always looking for the next challenge.</strong></p>
+      <h2>Curiosity has always been my starting point.</h2>
+      <p>As a kid, I questioned why the sun had to be yellow and turned supermarket trips into little explorations of brands, packaging and product choices. Years later, during my exchange in Germany, my best friend and I cleared the shelves of a Milka chocolate bar because we thought it was a limited edition. Maybe that was one of my first encounters with the power of marketing.</p>
+      <p>I chose Industrial Engineering to understand how businesses work, but I kept gravitating toward brands, innovation and creative projects. That curiosity eventually brought me to Northwestern, where I pursued my Master's in Integrated Marketing Communications.</p>
+      <p>Today, I bring together analytical thinking and creativity to connect ideas, people and business opportunities. I enjoy bringing energy into a room, connecting perspectives and helping teams move ideas forward.</p>
 
       <div class="mottos">
         <div class="motto">
@@ -553,10 +656,28 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
   </div>
 </section>
 
-<!-- ROADMAP -->
+<!-- WHAT I'M LOOKING FOR -->
+<section class="section looking" id="looking">
+  <div class="wrap looking-grid">
+    <div class="reveal">
+      <div class="eyebrow">What's next</div>
+      <h2>Looking for the next challenge worth saying YES to.</h2>
+      <p>I'm excited about opportunities where I can combine consumer understanding, creativity and strategic thinking to build brands, shape ideas and create meaningful experiences.</p>
+      <p>I'm especially drawn to collaborative, people-driven teams where curiosity is encouraged and ideas turn into action.</p>
+    </div>
+    <div class="looking-list reveal">
+      <div class="looking-item"><span>01</span>Brand Strategy</div>
+      <div class="looking-item"><span>02</span>Innovation</div>
+      <div class="looking-item"><span>03</span>Integrated Marketing</div>
+      <div class="looking-item"><span>04</span>Consumer Insights</div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
 <section class="section alt" id="journey">
   <div class="wrap">
-    <div class="roadmap-intro">
+    <div class="roadmap-intro reveal">
       <div class="eyebrow">The bigger picture</div>
       <h2>From systems to stories.</h2>
       <p class="lead">A journey shaped by curiosity, new challenges and the people I've learned from.</p>
@@ -595,100 +716,81 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
       </article>
     </div>
 
-    <div class="roadmap-note">One constant throughout: bringing people, perspectives and priorities together to move ideas forward.</div>
+    <div class="roadmap-note reveal">One constant throughout: bringing people, perspectives and priorities together to move ideas forward.</div>
   </div>
 </section>
 
 <!-- EXPERIENCE -->
 <section class="section" id="experience">
   <div class="wrap">
-    <div class="experience-intro">
-      <div class="eyebrow">The experience behind the person</div>
-      <h2>Every challenge shaped the way I work, lead and grow.</h2>
-      <p class="lead">Big challenges. Bigger lessons. Every experience has added a new perspective to how I understand business, collaboration and growth — and made me eager to keep challenging myself.</p>
-      <div class="experience-manifesto">I don't just look at each role as a step in my career. I see it as an opportunity to learn, contribute, bring people together and become better at what I do.</div>
+    <div class="experience-intro reveal">
+      <div class="eyebrow">The experience behind the ideas</div>
+      <h2>Big challenges. Bigger lessons.</h2>
+      <p class="lead">Every role has shaped how I think, collaborate and approach business. I see challenges as opportunities to learn, contribute and become better at what I do.</p>
     </div>
 
     <div class="role-list">
 
-      <article class="role">
+      <article class="role reveal">
         <div class="role-meta">JUN 2026 — AUG 2026<span>Chicago, USA</span></div>
         <div>
           <h3>Graduate Marketing Team Consultant</h3>
           <div class="role-sub">Panera Bread · Marketing strategy</div>
-          <p>Uncovered consumer, stakeholder and brand insights through market research. Translated those insights into go-to-market and integrated marketing recommendations, connecting consumer needs with business priorities and actionable execution plans.</p>
-          <div class="role-details">
-            <div class="detail"><b>What I developed</b><span>Strategic thinking · Consumer-centric mindset · Storytelling with data · Executive communication · Cross-functional alignment.</span></div>
-            <div class="detail"><b>What I took with me</b><span>The ability to turn complex information into clear business opportunities and actionable strategies.</span></div>
-          </div>
+          <p>Connected consumer, stakeholder and market insights with business priorities. Developed go-to-market and integrated marketing recommendations focused on value, convenience and customer experience.</p>
         </div>
       </article>
 
-      <article class="role">
+      <article class="role reveal">
         <div class="role-meta">2025 — 2026<span>Evanston, USA</span></div>
         <div>
           <h3>Market Researcher</h3>
           <div class="role-sub">Spiegel Research Center · Northwestern Medill</div>
-          <p>Conducted qualitative research exploring student-athletes, sponsorships, personal branding and consumer perceptions. Designed interviews and organized findings to uncover behavioral patterns and human insights, translating research into meaningful themes and strategic implications.</p>
-          <div class="role-details">
-            <div class="detail"><b>What I developed</b><span>Curiosity · Active listening · Research skills · Empathy · Critical thinking.</span></div>
-            <div class="detail"><b>What I took with me</b><span>A deeper understanding of the people behind the data and the stories behind consumer decisions.</span></div>
-          </div>
+          <p>Explored student-athletes' experiences with sponsorships, personal branding and academics through qualitative research and interviews. Translated findings into human insights and strategic implications.</p>
         </div>
       </article>
 
-      <article class="role">
+      <article class="role reveal">
         <div class="role-meta">NOV 2023 — SEP 2025<span>Mexico City, Mexico</span></div>
         <div>
           <h3>Procurement Coordinator, Foods Division</h3>
           <div class="role-sub">Unilever · Innovation & business operations</div>
-          <p>Led cross-functional initiatives connecting procurement, operations, suppliers and innovation. Helped develop and optimize business continuity processes, coordinated regional teams and collaborated with Marketing on flavor innovation initiatives. Selected for Unilever's Ufluencer program.</p>
-          <div class="role-details">
-            <div class="detail"><b>What I developed</b><span>Leadership · Cross-functional collaboration · Adaptability · Influence without authority · Problem-solving.</span></div>
-            <div class="detail"><b>What I took with me</b><span>The ability to connect different functions, align priorities and bring structure to complex challenges.</span></div>
-          </div>
+          <p>Led cross-functional initiatives connecting procurement, operations, suppliers and innovation. Coordinated regional teams, supported business continuity and collaborated with Marketing on innovation initiatives. Selected for Unilever's Ufluencer program.</p>
         </div>
       </article>
 
-      <article class="role">
+      <article class="role reveal">
         <div class="role-meta">MAY 2022 — OCT 2023<span>Mexico City, Mexico</span></div>
         <div>
           <h3>Direct Procurement Associate Manager</h3>
           <div class="role-sub">Danone · Raws & Packs</div>
-          <p>Managed primary and secondary packaging categories, developing market-driven sourcing strategies and building long-term supplier partnerships. Collaborated with Marketing on innovation opportunities and created INNODAY, bringing packaging suppliers together to share new ideas and developments.</p>
-          <div class="role-details">
-            <div class="detail"><b>What I developed</b><span>Negotiation · Relationship building · Strategic planning · Commercial awareness · Decision-making.</span></div>
-            <div class="detail"><b>What I took with me</b><span>A stronger commercial mindset and the ability to create value through collaboration and strategic partnerships.</span></div>
-          </div>
+          <p>Managed packaging categories and strategic supplier partnerships. Collaborated with Marketing on innovation opportunities and created INNODAY, bringing suppliers and marketing teams together to explore new packaging ideas.</p>
         </div>
       </article>
 
-      <article class="role">
+      <article class="role reveal">
         <div class="role-meta">NOV 2020 — MAY 2022<span>Mexico</span></div>
         <div>
           <h3>Direct Procurement Representative</h3>
           <div class="role-sub">Eastman · Process improvement</div>
-          <p>Led sourcing initiatives and supplier negotiations across indirect spend categories. Developed a digital transformation proposal to improve purchasing and invoicing processes, and built a marketing supplier network from scratch to support internal business needs.</p>
-          <div class="role-details">
-            <div class="detail"><b>What I developed</b><span>Initiative · Ownership · Analytical thinking · Process optimization · Stakeholder management.</span></div>
-            <div class="detail"><b>What I took with me</b><span>The confidence to identify opportunities, challenge existing processes and build solutions from scratch.</span></div>
-          </div>
+          <p>Led sourcing initiatives and supplier negotiations, developed a digital transformation proposal for purchasing and invoicing processes, and built a marketing supplier network from scratch.</p>
         </div>
       </article>
 
-      <article class="role">
+      <article class="role reveal">
         <div class="role-meta">OCT 2019 — NOV 2020<span>Mexico City, Mexico</span></div>
         <div>
           <h3>Marketing & Business Services Intern</h3>
           <div class="role-sub">Unilever · My first steps into CPG</div>
-          <p>Supported supplier coordination and strategic sourcing initiatives, working with multiple suppliers and regional stakeholders on marketing-related projects. Coordinated suppliers for a digital influencer initiative and supported strategic sourcing for a regional business project.</p>
-          <div class="role-details">
-            <div class="detail"><b>What I developed</b><span>Communication · Collaboration · Attention to detail · Ownership · Learning agility.</span></div>
-            <div class="detail"><b>What I took with me</b><span>An early appreciation for the people, coordination and strategy behind successful marketing initiatives.</span></div>
-          </div>
+          <p>Supported marketing-related projects, supplier coordination and strategic sourcing initiatives. Coordinated suppliers for a digital influencer initiative and worked with regional stakeholders.</p>
         </div>
       </article>
 
+    </div>
+
+    <div class="manifesto reveal">
+      <div class="eyebrow">How I approach challenges</div>
+      <h3>I believe great things happen when people come together with a shared purpose.</h3>
+      <p>I enjoy bringing energy into a room, connecting different perspectives and helping teams turn ideas into action. For me, leadership is about creating an environment where people feel motivated, valued and excited to contribute.</p>
     </div>
   </div>
 </section>
@@ -696,33 +798,33 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 <!-- SELECTED WORK -->
 <section class="section alt" id="work">
   <div class="wrap">
-    <div class="eyebrow">A few things I've worked on</div>
-    <h2>Ideas, insights & action.</h2>
-    <p class="lead">I enjoy connecting research with real business questions, then turning what we learn into a direction teams can act on.</p>
+    <div class="eyebrow reveal">A few things I've worked on</div>
+    <h2 class="reveal">Ideas, insights & action.</h2>
+    <p class="lead reveal">I enjoy connecting research with real business questions, then turning what we learn into a direction teams can act on.</p>
 
     <div class="projects">
-      <article class="project">
+      <article class="project reveal">
         <div class="project-number">01 / MARKETING STRATEGY</div>
         <h3>Panera Bread</h3>
-        <p>How can a brand turn consumer and market insights into meaningful growth opportunities? Research and strategic thinking informed go-to-market and integrated marketing recommendations focused on value, convenience and customer experience.</p>
+        <p>Turning consumer and market insights into growth opportunities. Research and strategic thinking informed go-to-market and integrated marketing recommendations focused on value, convenience and customer experience.</p>
         <div class="tags">Consumer insights · Go-to-market · IMC</div>
       </article>
 
-      <article class="project">
+      <article class="project reveal">
         <div class="project-number">02 / CONSUMER RESEARCH</div>
         <h3>Spiegel Research Center</h3>
         <p>Exploring the experiences of student-athletes navigating sponsorships, personal branding and academics. Research focused on the people behind the athlete identity, including opportunities, pressures and stories often left unseen.</p>
         <div class="tags">Research · Interviews · Consumer insights</div>
       </article>
 
-      <article class="project">
-        <div class="project-number">03 / BRAND BUILDING</div>
+      <article class="project reveal">
+        <div class="project-number">03 / BRAND STORYTELLING</div>
         <h3>Molca</h3>
-        <p>A family wine story rooted in Mexican identity, origin and a passion worth sharing. A personal connection to family, culture and the art of creating something meaningful together.</p>
-        <div class="tags">Family · Mexican roots · Storytelling</div>
+        <p>A family wine project rooted in Mexican identity, shared passion and connection to our origins. A story about family, culture and creating something meaningful that can transcend generations.</p>
+        <div class="tags">Family · Mexican roots · Brand storytelling</div>
       </article>
 
-      <article class="project">
+      <article class="project reveal">
         <div class="project-number">04 / BUSINESS & INNOVATION</div>
         <h3>From operations to opportunity</h3>
         <p>Across Unilever, Danone and Eastman, I learned to connect people, processes and business priorities. That experience continues to shape how I approach strategy, innovation and collaboration.</p>
@@ -735,148 +837,129 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 <!-- EDUCATION -->
 <section class="section" id="education">
   <div class="wrap">
-    <div class="eyebrow">Learning never stops</div>
-    <h2>Education & exploration.</h2>
-    <p class="lead">Building new perspectives through education, research and hands-on experiences.</p>
-
-    <div class="education-grid">
-      <article class="education-card">
-        <div class="date">2025 — 2026</div>
+    <div class="section-intro reveal">
+      <div class="eyebrow">Learning never stops</div>
+      <h2>Education & exploration.</h2>
+    </div>
+    <div class="projects">
+      <article class="project reveal">
+        <div class="project-number">2025 — 2026</div>
         <h3>Northwestern University</h3>
         <p>Master's in Integrated Marketing Communications · Medill School · Evanston, USA</p>
       </article>
-
-      <article class="education-card">
-        <div class="date">2016 — 2020</div>
+      <article class="project reveal">
+        <div class="project-number">2016 — 2020</div>
         <h3>Universidad Iberoamericana</h3>
         <p>Industrial Engineering · Certificate in Social Entrepreneurship · Mexico City, Mexico</p>
       </article>
-
-      <article class="education-card">
-        <div class="date">RESEARCH & PROGRAMS</div>
-        <h3>Beyond the classroom</h3>
-        <p>Spiegel Research Center · MIT SCALE · TREPCAMP Entrepreneurship Program</p>
-      </article>
-
-      <article class="education-card">
-        <div class="date">CERTIFICATES</div>
-        <h3>Additional learning</h3>
-        <div class="certificate-placeholder">Certificate 01 — Details to be added</div>
-        <div class="certificate-placeholder">Certificate 02 — Details to be added</div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- MOLCA -->
-<section class="section molca" id="molca">
-  <div class="wrap">
-    <div class="eyebrow">A story rooted in family</div>
-    <h2>A story that brings us back to our roots.</h2>
-    <p class="lead">Family, Mexican roots, shared passions and the joy of creating something meaningful together.</p>
-
-    <div class="molca-grid">
-      <div class="molca-art">
-        <div class="molca-word">MOLCA</div>
-      </div>
-
-      <div class="molca-copy">
-        <div class="eyebrow">Family · Culture · Shared passion</div>
-        <h3>More than wine. A way to celebrate where we come from.</h3>
-        <p>Some stories begin with a plan. Others begin around a table, through family, shared passions and the traditions that connect us. Molca grew from our love for wine and our desire to reconnect with our Mexican roots.</p>
-        <p>For us, it is more than a bottle. It is a way to celebrate our culture, honor where we come from and bring people together around something we love. It is also an expression of the art of creating: turning a shared passion into a story with its own identity.</p>
-        <p>Being part of Molca has reminded me that the most meaningful things are often grounded in family, culture and passion. It has given me another way to explore creativity, storytelling and the power of building something that can connect generations and <strong style="color:white">transcend.</strong></p>
-
-        <div class="molca-values">
-          <span>Family roots</span>
-          <span>Mexican identity</span>
-          <span>Shared passion</span>
-          <span>The art of creating</span>
-        </div>
-        <div class="actions">
-          <a class="btn" style="color:white;border-color:#AFC9E0" href="https://www.vinomolca.com/" target="_blank" rel="noopener">Discover Molca</a>
-        </div>
-      </div>
     </div>
   </div>
 </section>
 
 <!-- BEYOND WORK -->
-<section class="section" id="beyond">
+<section class="section alt" id="beyond">
   <div class="wrap">
-    <div class="eyebrow">Beyond the job titles</div>
-    <h2>What else shapes my perspective.</h2>
+    <div class="section-intro reveal">
+      <div class="eyebrow">Beyond the job titles</div>
+      <h2>What else shapes my perspective.</h2>
+    </div>
 
     <div class="passions">
-      <article class="passion">
+      <article class="passion reveal">
         <div class="passion-symbol">♡</div>
-        <h3>Family &amp; connection</h3>
-        <p>Family is at the heart of who I am. I believe in showing up for the people around me, celebrating their wins and building the kind of connections that make life richer. My “rainbow people” are a big part of that.</p>
+        <h3>Family & connection</h3>
+        <p>My family, meaningful relationships and my favorite kind of people: rainbow people who bring energy and enthusiasm to life.</p>
       </article>
-      <article class="passion">
-        <div class="passion-symbol">✳</div>
+      <article class="passion reveal">
+        <div class="passion-symbol">◎</div>
         <h3>Multicultural by nature</h3>
-        <p>Living, learning and working across cultures has taught me to stay open, embrace different perspectives and find common ground. Diversity makes conversations richer and ideas stronger.</p>
+        <p>Living and learning across cultures has taught me to stay open, appreciate different perspectives and find common ground.</p>
       </article>
-      <article class="passion">
-        <div class="passion-symbol">◈</div>
+      <article class="passion reveal">
+        <div class="passion-symbol">✳</div>
         <h3>Values that guide me</h3>
-        <p>Curiosity, empathy, respect, optimism and ownership shape how I approach challenges and relationships. I believe in bringing positive energy, keeping an open mind and making people feel part of something.</p>
+        <p>Curiosity, empathy, respect, optimism and ownership. I believe positive energy makes a difference in every team.</p>
       </article>
     </div>
 
-    <div class="community">
+    <div class="community reveal">
       <div class="eyebrow">Community & volunteering</div>
       <h3>Making room for different perspectives.</h3>
       <p>CamBIO · PROED · KALIMORI · EarthX · POP Movement</p>
     </div>
 
-    <div style="margin-top:55px">
-      <div class="eyebrow">Tools, skills &amp; languages</div>
-      <h2 style="font-size:clamp(32px,4vw,44px);margin-top:10px">A mix of strategy, analytical thinking and people skills.</h2>
-      <div class="skill-groups">
-        <div class="skill-group">
-          <h3>Strategic &amp; Marketing</h3>
-          <p>Turning consumer understanding and business priorities into clear direction.</p>
-          <div class="skills">
-            <span class="skill">Consumer Insights</span><span class="skill">Marketing Strategy</span><span class="skill">Brand Development</span><span class="skill">Innovation</span><span class="skill">Go-to-Market Strategy</span><span class="skill">Integrated Marketing Communications</span><span class="skill">Storytelling</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Analytical &amp; Technical</h3>
-          <p>Tools and methods that help me explore data, understand markets and make informed decisions.</p>
-          <div class="skills">
-            <span class="skill">Qualtrics</span><span class="skill">Tableau</span><span class="skill">Brandwatch</span><span class="skill">Circana</span><span class="skill">Mintel</span><span class="skill">Simple Analytics</span><span class="skill">Excel</span><span class="skill">SAP</span><span class="skill">Salesforce</span><span class="skill">Google Ads</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>People &amp; Leadership</h3>
-          <p>How I like to work: bringing people together, creating momentum and helping teams do their best work.</p>
-          <div class="skills">
-            <span class="skill">Cross-functional Leadership</span><span class="skill">Team Collaboration</span><span class="skill">Stakeholder Management</span><span class="skill">Relationship Building</span><span class="skill">Influencing &amp; Alignment</span><span class="skill">Ownership &amp; Initiative</span><span class="skill">Communication &amp; Empathy</span><span class="skill">Adaptability</span><span class="skill">Positive Team Culture</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>How I show up</h3>
-          <p>A few principles I try to bring into every team and every challenge.</p>
-          <div class="skills">
-            <span class="skill">Curiosity</span><span class="skill">Positive Energy</span><span class="skill">Creative Thinking</span><span class="skill">Problem-solving</span><span class="skill">Learning Agility</span><span class="skill">Respect &amp; Trust</span>
-          </div>
+    <div class="section-intro reveal" style="margin-top:55px;margin-bottom:20px">
+      <div class="eyebrow">What I bring to the table</div>
+      <h2 style="font-size:38px">Skills & tools.</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3>Strategic & Marketing</h3>
+        <div class="skills">
+          <span class="skill">Consumer Insights</span>
+          <span class="skill">Marketing Strategy</span>
+          <span class="skill">Brand Development</span>
+          <span class="skill">Innovation</span>
+          <span class="skill">Go-to-Market</span>
+          <span class="skill">Integrated Marketing</span>
+          <span class="skill">Storytelling</span>
         </div>
       </div>
-      <div class="language-panel">
-        <div><div class="eyebrow">Languages</div><div style="font-size:19px;font-weight:800">Different languages. Different perspectives.</div></div>
-        <div class="language-list">
-          <span>Spanish <small>Native</small></span><span>English <small>Fluent</small></span><span>German <small>Fluent</small></span><span>French <small>Basic</small></span>
+
+      <div class="skill-group reveal">
+        <h3>Analytical & Technical</h3>
+        <div class="skills">
+          <span class="skill">Qualtrics</span>
+          <span class="skill">Tableau</span>
+          <span class="skill">Brandwatch</span>
+          <span class="skill">Circana</span>
+          <span class="skill">Mintel</span>
+          <span class="skill">Simple Analytics</span>
+          <span class="skill">Excel</span>
+          <span class="skill">SAP</span>
+          <span class="skill">Salesforce</span>
+          <span class="skill">Google Ads</span>
         </div>
       </div>
+
+      <div class="skill-group reveal">
+        <h3>People & Leadership</h3>
+        <div class="skills">
+          <span class="skill">Cross-functional Leadership</span>
+          <span class="skill">Team Collaboration</span>
+          <span class="skill">Stakeholder Management</span>
+          <span class="skill">Relationship Building</span>
+          <span class="skill">Influencing & Alignment</span>
+          <span class="skill">Ownership & Initiative</span>
+          <span class="skill">Communication & Empathy</span>
+          <span class="skill">Adaptability</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3>How I show up</h3>
+        <div class="skills">
+          <span class="skill">Curiosity</span>
+          <span class="skill">Positive Energy</span>
+          <span class="skill">Creative Thinking</span>
+          <span class="skill">Problem-solving</span>
+          <span class="skill">Learning Agility</span>
+          <span class="skill">Respect & Trust</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="languages reveal">
+      <div class="eyebrow">Languages</div>
+      <p><strong>Spanish</strong> Native &nbsp; · &nbsp; <strong>English</strong> Fluent &nbsp; · &nbsp; <strong>German</strong> Fluent &nbsp; · &nbsp; <strong>French</strong> Basic</p>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
-  <div class="wrap">
+  <div class="wrap reveal">
     <div class="eyebrow">Let's connect</div>
     <h2>Good ideas start with a conversation.</h2>
     <p>I'm always happy to connect with curious, creative people who are excited about building brands, solving challenges and making things happen.</p>
@@ -896,6 +979,39 @@ footer .wrap {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
     <span>Business · Marketing · Strategy</span>
   </div>
 </footer>
+
+<script>
+const revealItems = document.querySelectorAll('.reveal');
+const roadmap = document.querySelector('.roadmap');
+
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+
+  revealItems.forEach(item => observer.observe(item));
+
+  if (roadmap) {
+    const roadmapObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          roadmap.classList.add('in-view');
+          roadmapObserver.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.2});
+    roadmapObserver.observe(roadmap);
+  }
+} else {
+  revealItems.forEach(item => item.classList.add('visible'));
+  if (roadmap) roadmap.classList.add('in-view');
+}
+</script>
 
 </body>
 </html>
